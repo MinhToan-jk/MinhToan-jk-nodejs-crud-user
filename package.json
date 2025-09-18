@@ -1,0 +1,33 @@
+{
+  "name": "full-backend-zero",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ./src/views/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MinhToan-jk/node.js.git"
+  },
+  "keywords": [
+    "nodejs",
+    "react"
+  ],
+  "author": "Minh Toan Nguyen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MinhToan-jk/node.js/issues"
+  },
+  "homepage": "https://github.com/MinhToan-jk/node.js#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "16.4.7",
+    "ejs": "3.1.10",
+    "express": "4.21.2",
+    "mysql2": "3.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
